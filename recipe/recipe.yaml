@@ -1,5 +1,5 @@
 context:
-  version: "0.9.0"
+  version: "0.9.1"
 
 package:
   name: castxml
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/CastXML/CastXML/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 14ccfdde18b0714d86e970a89761341eb2b3f5b5283d67272d268e781a8e0bfa
+  sha256: fbc9ed3e77563ca2e2980526dab0bd846406d0fbd533cfe8c024fe668f2d3cb2
 
 build:
   number: 0
